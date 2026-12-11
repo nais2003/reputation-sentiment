@@ -1,0 +1,384 @@
+{
+  "best_model": "Logistic Regression",
+  "selection_metric": "mean cross-validated macro F1 on the training set",
+  "language": "english",
+  "n_train": 9104,
+  "n_test": 2277,
+  "vocabulary_size": 9923,
+  "models": {
+    "Logistic Regression": {
+      "cv_f1_mean": 0.8643376262847389,
+      "cv_f1_std": 0.011881752794483488,
+      "best_params": {},
+      "train_seconds": 3.8705559999943944,
+      "test": {
+        "accuracy": 0.9108476064997804,
+        "precision": 0.7649484536082474,
+        "recall": 0.8065217391304348,
+        "f1": 0.7851851851851852,
+        "precision_macro": 0.8576416375184094,
+        "recall_macro": 0.8718904788112273,
+        "f1_macro": 0.864468458483421,
+        "confusion_matrix": [
+          [
+            1703,
+            114
+          ],
+          [
+            89,
+            371
+          ]
+        ],
+        "report": {
+          "Negative": {
+            "precision": 0.9503348214285714,
+            "recall": 0.9372592184920198,
+            "f1-score": 0.9437517317816569,
+            "support": 1817.0
+          },
+          "Positive": {
+            "precision": 0.7649484536082474,
+            "recall": 0.8065217391304348,
+            "f1-score": 0.7851851851851852,
+            "support": 460.0
+          },
+          "accuracy": 0.9108476064997804,
+          "macro avg": {
+            "precision": 0.8576416375184094,
+            "recall": 0.8718904788112273,
+            "f1-score": 0.864468458483421,
+            "support": 2277.0
+          },
+          "weighted avg": {
+            "precision": 0.912883029949718,
+            "recall": 0.9108476064997804,
+            "f1-score": 0.911718086004592,
+            "support": 2277.0
+          }
+        }
+      }
+    },
+    "Naive Bayes": {
+      "cv_f1_mean": 0.7964366183582254,
+      "cv_f1_std": 0.011667346302334678,
+      "best_params": {},
+      "train_seconds": 3.138844400004018,
+      "test": {
+        "accuracy": 0.8906455862977603,
+        "precision": 0.9306122448979591,
+        "recall": 0.4956521739130435,
+        "f1": 0.6468085106382979,
+        "precision_macro": 0.9082195082757512,
+        "recall_macro": 0.7431480462300495,
+        "f1_macro": 0.7910581914064443,
+        "confusion_matrix": [
+          [
+            1800,
+            17
+          ],
+          [
+            232,
+            228
+          ]
+        ],
+        "report": {
+          "Negative": {
+            "precision": 0.8858267716535433,
+            "recall": 0.9906439185470556,
+            "f1-score": 0.9353078721745908,
+            "support": 1817.0
+          },
+          "Positive": {
+            "precision": 0.9306122448979591,
+            "recall": 0.4956521739130435,
+            "f1-score": 0.6468085106382979,
+            "support": 460.0
+          },
+          "accuracy": 0.8906455862977603,
+          "macro avg": {
+            "precision": 0.9082195082757512,
+            "recall": 0.7431480462300495,
+            "f1-score": 0.7910581914064443,
+            "support": 2277.0
+          },
+          "weighted avg": {
+            "precision": 0.8948743420059505,
+            "recall": 0.8906455862977603,
+            "f1-score": 0.8770251728743296,
+            "support": 2277.0
+          }
+        }
+      }
+    },
+    "Linear SVM": {
+      "cv_f1_mean": 0.8631332645915105,
+      "cv_f1_std": 0.010481945180496098,
+      "best_params": {},
+      "train_seconds": 0.8522795000026235,
+      "test": {
+        "accuracy": 0.9090909090909091,
+        "precision": 0.762993762993763,
+        "recall": 0.7978260869565217,
+        "f1": 0.7800212539851222,
+        "precision_macro": 0.8556060128999996,
+        "recall_macro": 0.8675426527242707,
+        "f1_macro": 0.8613640728824034,
+        "confusion_matrix": [
+          [
+            1703,
+            114
+          ],
+          [
+            93,
+            367
+          ]
+        ],
+        "report": {
+          "Negative": {
+            "precision": 0.9482182628062361,
+            "recall": 0.9372592184920198,
+            "f1-score": 0.9427068917796845,
+            "support": 1817.0
+          },
+          "Positive": {
+            "precision": 0.762993762993763,
+            "recall": 0.7978260869565217,
+            "f1-score": 0.7800212539851222,
+            "support": 460.0
+          },
+          "accuracy": 0.9090909090909091,
+          "macro avg": {
+            "precision": 0.8556060128999996,
+            "recall": 0.8675426527242707,
+            "f1-score": 0.8613640728824034,
+            "support": 2277.0
+          },
+          "weighted avg": {
+            "precision": 0.9107991719350295,
+            "recall": 0.9090909090909091,
+            "f1-score": 0.9098411063666416,
+            "support": 2277.0
+          }
+        }
+      }
+    },
+    "Random Forest": {
+      "cv_f1_mean": 0.8504895286879373,
+      "cv_f1_std": 0.0078052856446754835,
+      "best_params": {},
+      "train_seconds": 12.08786240000336,
+      "test": {
+        "accuracy": 0.8823012736056214,
+        "precision": 0.7,
+        "recall": 0.7304347826086957,
+        "f1": 0.7148936170212766,
+        "precision_macro": 0.8154980523094045,
+        "recall_macro": 0.8255916345624656,
+        "f1_macro": 0.820368778626853,
+        "confusion_matrix": [
+          [
+            1673,
+            144
+          ],
+          [
+            124,
+            336
+          ]
+        ],
+        "report": {
+          "Negative": {
+            "precision": 0.9309961046188091,
+            "recall": 0.9207484865162355,
+            "f1-score": 0.9258439402324294,
+            "support": 1817.0
+          },
+          "Positive": {
+            "precision": 0.7,
+            "recall": 0.7304347826086957,
+            "f1-score": 0.7148936170212766,
+            "support": 460.0
+          },
+          "accuracy": 0.8823012736056214,
+          "macro avg": {
+            "precision": 0.8154980523094045,
+            "recall": 0.8255916345624656,
+            "f1-score": 0.820368778626853,
+            "support": 2277.0
+          },
+          "weighted avg": {
+            "precision": 0.8843302248978375,
+            "recall": 0.8823012736056214,
+            "f1-score": 0.8832277133210854,
+            "support": 2277.0
+          }
+        }
+      }
+    }
+  },
+  "top_terms": {
+    "positive": [
+      [
+        "thank",
+        15.108
+      ],
+      [
+        "great",
+        7.774
+      ],
+      [
+        "love",
+        7.57
+      ],
+      [
+        "awesom",
+        7.504
+      ],
+      [
+        "not wait",
+        6.689
+      ],
+      [
+        "best",
+        6.044
+      ],
+      [
+        "amaz",
+        5.728
+      ],
+      [
+        "impress",
+        5.277
+      ],
+      [
+        "kudo",
+        4.815
+      ],
+      [
+        "thx",
+        4.707
+      ],
+      [
+        "good",
+        4.475
+      ],
+      [
+        "excel",
+        4.125
+      ],
+      [
+        "happi",
+        4.062
+      ],
+      [
+        "no worri",
+        3.988
+      ],
+      [
+        "no problem",
+        3.905
+      ],
+      [
+        "anytim",
+        3.754
+      ],
+      [
+        "excit",
+        3.722
+      ],
+      [
+        "cool",
+        3.62
+      ],
+      [
+        "appreci",
+        3.591
+      ],
+      [
+        "rock",
+        3.577
+      ]
+    ],
+    "negative": [
+      [
+        "not",
+        -8.896
+      ],
+      [
+        "hour",
+        -7.424
+      ],
+      [
+        "delay",
+        -6.065
+      ],
+      [
+        "no",
+        -5.942
+      ],
+      [
+        "worst",
+        -5.766
+      ],
+      [
+        "hold",
+        -5.409
+      ],
+      [
+        "noth",
+        -4.484
+      ],
+      [
+        "rude",
+        -4.33
+      ],
+      [
+        "stuck",
+        -4.295
+      ],
+      [
+        "bag",
+        -4.28
+      ],
+      [
+        "luggag",
+        -4.167
+      ],
+      [
+        "never fli",
+        -3.935
+      ],
+      [
+        "need",
+        -3.801
+      ],
+      [
+        "sit",
+        -3.74
+      ],
+      [
+        "tri",
+        -3.71
+      ],
+      [
+        "screw",
+        -3.647
+      ],
+      [
+        "cancel",
+        -3.595
+      ],
+      [
+        "websit",
+        -3.576
+      ],
+      [
+        "pay",
+        -3.432
+      ],
+      [
+        "happen",
+        -3.377
+      ]
+    ]
+  }
+}

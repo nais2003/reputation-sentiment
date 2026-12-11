@@ -1,0 +1,71 @@
+{
+  "n_rows": 14640,
+  "n_columns": 15,
+  "columns": {
+    "tweet_id": "int64",
+    "airline_sentiment": "str",
+    "airline_sentiment_confidence": "float64",
+    "negativereason": "str",
+    "negativereason_confidence": "float64",
+    "airline": "str",
+    "airline_sentiment_gold": "str",
+    "name": "str",
+    "negativereason_gold": "str",
+    "retweet_count": "int64",
+    "text": "str",
+    "tweet_coord": "str",
+    "tweet_created": "str",
+    "tweet_location": "str",
+    "user_timezone": "str"
+  },
+  "missing_values": {
+    "tweet_id": 0,
+    "airline_sentiment": 0,
+    "airline_sentiment_confidence": 0,
+    "negativereason": 5462,
+    "negativereason_confidence": 4118,
+    "airline": 0,
+    "airline_sentiment_gold": 14600,
+    "name": 0,
+    "negativereason_gold": 14608,
+    "retweet_count": 0,
+    "text": 0,
+    "tweet_coord": 13621,
+    "tweet_created": 0,
+    "tweet_location": 4733,
+    "user_timezone": 4820
+  },
+  "duplicate_texts": 213,
+  "detected": {
+    "text": "text",
+    "label": "airline_sentiment",
+    "company": "airline"
+  },
+  "raw_label_distribution": {
+    "negative": 9178,
+    "neutral": 3099,
+    "positive": 2363
+  },
+  "words_per_review": {
+    "mean": 17.7,
+    "median": 19.0,
+    "min": 2,
+    "max": 36
+  },
+  "memory_mb": 4.56,
+  "n_companies": 6,
+  "top_companies": {
+    "United": 3822,
+    "US Airways": 2913,
+    "American": 2759,
+    "Southwest": 2420,
+    "Delta": 2222,
+    "Virgin America": 504
+  },
+  "clean_rows": 11381,
+  "dropped_rows": 3259,
+  "label_distribution": {
+    "Negative": 9083,
+    "Positive": 2298
+  }
+}
